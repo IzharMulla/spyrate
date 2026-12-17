@@ -1,0 +1,468 @@
+[
+  {
+    "businessName": "Velvet Closet Thrift",
+    "platform": "instagram",
+    "handle": "@velvet_closet.in",
+    "phone": "+91 90000 01001",
+    "category": "fashion",
+    "reports": [
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 3200, "description": "Paid Rs. 3,200 via UPI for a winter trench coat; account blocked me the next morning.", "status": "verified" },
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 2800, "description": "Promised dispatch in 48 hours, stopped answering DMs after payment confirmation.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "KicksVault Drops",
+    "platform": "instagram",
+    "handle": "@kicksvault_drops",
+    "phone": "+91 90000 01002",
+    "category": "fashion",
+    "reports": [
+      { "type": "scam_report", "category": "fake_product", "amountLost": 4500, "description": "Advertised authentic sneakers but shipped low-grade plastic replicas with no return address.", "status": "verified" },
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 5200, "description": "Asked for extra customs fee after UPI transfer, then restricted comments and blocked.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Aura Silk Emporium",
+    "platform": "instagram",
+    "handle": "@aurasilk_emporium",
+    "phone": "+91 90000 01003",
+    "category": "fashion",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Delivered Banarasi saree within 4 days with proper GST bill and courier tracking.", "status": "verified" },
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Fabric quality matched the reel exactly and exchange support was prompt.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "NovaTech Refurb",
+    "platform": "telegram",
+    "handle": "@novatech_refurb",
+    "phone": "+91 90000 01004",
+    "category": "electronics",
+    "reports": [
+      { "type": "scam_report", "category": "fake_tracking", "amountLost": 8900, "description": "Shared a forged courier slip for an open-box tablet that never left the warehouse.", "status": "verified" },
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 6500, "description": "Removed me from the Telegram channel right after receiving advance payment.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "VoltGear Hub",
+    "platform": "whatsapp",
+    "handle": "@voltgear_wa",
+    "phone": "+91 90000 01005",
+    "category": "electronics",
+    "reports": [
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 2100, "description": "Ordered MagSafe power bank via WhatsApp catalog; never shipped after 2 weeks.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "GlowBerry Botanicals",
+    "platform": "instagram",
+    "handle": "@glowberry.skin",
+    "phone": "+91 90000 01006",
+    "category": "beauty",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Fresh batch vitamin C serum with tamper-proof seal and timely Delhivery tracking.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "LuxeBeauty Imports",
+    "platform": "instagram",
+    "handle": "@luxebeauty_imports",
+    "phone": "+91 90000 01007",
+    "category": "beauty",
+    "reports": [
+      { "type": "scam_report", "category": "fake_product", "amountLost": 3400, "description": "Sold counterfeit Korean sunscreen tubes with misspelled ingredient labels.", "status": "verified" },
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 2600, "description": "Second order never arrived and seller stopped replying on WhatsApp.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "StreamPass Keys",
+    "platform": "telegram",
+    "handle": "@streampass_keys",
+    "phone": "+91 90000 01008",
+    "category": "digital_services",
+    "reports": [
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 1800, "description": "Annual software key stopped working in 3 days and admin blocked my account.", "status": "verified" },
+      { "type": "scam_report", "category": "impersonation", "amountLost": 1500, "description": "Using another verified reseller's screenshots and logo to trick buyers.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "CodeCraft Templates",
+    "platform": "website",
+    "handle": "codecraft-ui.shop",
+    "phone": "+91 90000 01009",
+    "category": "digital_services",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Instant download link and responsive support for UI kit license.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "SaffronSpice Direct",
+    "platform": "whatsapp",
+    "handle": "@saffronspice_wa",
+    "phone": "+91 90000 01010",
+    "category": "other",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Authentic Kashmiri saffron delivered with COD option and lab certificate.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "StreetWear Plug IN",
+    "platform": "instagram",
+    "handle": "@streetwear_plug.in",
+    "phone": "+91 90000 01011",
+    "category": "fashion",
+    "reports": [
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 3800, "description": "Oversized hoodie order never dispatched; kept saying dispatch tomorrow for 18 days.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "PixelDrop Audio",
+    "platform": "telegram",
+    "handle": "@pixeldrop_audio",
+    "phone": "+91 90000 01012",
+    "category": "electronics",
+    "reports": [
+      { "type": "scam_report", "category": "fake_tracking", "amountLost": 4100, "description": "Provided tracking ID belonging to a different city altogether.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Mitti Clay Studio",
+    "platform": "instagram",
+    "handle": "@mitticlay_studio",
+    "phone": "+91 90000 01013",
+    "category": "other",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Ceramic mugs arrived bubble-wrapped with zero breakage.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Apex Watch Vault",
+    "platform": "instagram",
+    "handle": "@apexwatch_vault",
+    "phone": "+91 90000 01014",
+    "category": "fashion",
+    "reports": [
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 7200, "description": "Took Rs. 7,200 booking deposit for vintage watch and immediately blocked.", "status": "verified" },
+      { "type": "scam_report", "category": "impersonation", "amountLost": 5500, "description": "Cloned photos from a legitimate Mumbai watch collector page.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Diva Nails Boutique",
+    "platform": "instagram",
+    "handle": "@divanails.boutique",
+    "phone": "+91 90000 01015",
+    "category": "beauty",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Custom press-on nails fit well and shipped within 3 days.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "CloudLicense Mart",
+    "platform": "whatsapp",
+    "handle": "@cloudlicense_mart",
+    "phone": "+91 90000 01016",
+    "category": "digital_services",
+    "reports": [
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 2400, "description": "Paid for design suite seat; never received invite email.", "status": "verified" },
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 1900, "description": "Stopped seeing blue ticks and blocked my WhatsApp number.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "CottonWeave Jaipur",
+    "platform": "website",
+    "handle": "cottonweave-jaipur.in",
+    "phone": "+91 90000 01017",
+    "category": "fashion",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Block-printed kurtas arrived cleanly packaged with easy size exchange.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "ByteBazaar Deals",
+    "platform": "telegram",
+    "handle": "@bytebazaar_deals",
+    "phone": "+91 90000 01018",
+    "category": "electronics",
+    "reports": [
+      { "type": "scam_report", "category": "fake_product", "amountLost": 3100, "description": "SSD enclosure contained a dummy weight instead of an NVMe drive.", "status": "verified" },
+      { "type": "scam_report", "category": "fake_tracking", "amountLost": 2900, "description": "Sent cancelled airway bill screenshot on Telegram.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Amber Glow Candles",
+    "platform": "instagram",
+    "handle": "@amberglow.candles",
+    "phone": "+91 90000 01019",
+    "category": "other",
+    "reports": []
+  },
+  {
+    "businessName": "ThriftFinds Delhi",
+    "platform": "instagram",
+    "handle": "@thriftfinds_del",
+    "phone": "+91 90000 01020",
+    "category": "fashion",
+    "reports": [
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 1450, "description": "Claimed parcel was lost in transit and refused refund for over a month.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "PureHerbs Apothecary",
+    "platform": "whatsapp",
+    "handle": "@pureherbs_apothecary",
+    "phone": "+91 90000 01021",
+    "category": "beauty",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Herbal hair oil arrived in glass bottle with batch date printed.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "SwiftRepair Parts",
+    "platform": "website",
+    "handle": "swiftrepair-parts.com",
+    "phone": "+91 90000 01022",
+    "category": "electronics",
+    "reports": [
+      { "type": "scam_report", "category": "fake_product", "amountLost": 2700, "description": "Laptop battery billed as OEM was generic and failed within a week.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Zari Bridal Studio",
+    "platform": "instagram",
+    "handle": "@zaribridal_studio",
+    "phone": "+91 90000 01023",
+    "category": "fashion",
+    "reports": [
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 9500, "description": "Collected Rs. 9,500 advance for custom lehenga and deactivated DMs.", "status": "verified" },
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 8000, "description": "Zero response after advance payment; phone switched off.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "DeckMaster Skins",
+    "platform": "instagram",
+    "handle": "@deckmaster_skins",
+    "phone": "+91 90000 01024",
+    "category": "electronics",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "3M vinyl console wraps cut accurately and shipped quickly.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "RankBoost Agency",
+    "platform": "telegram",
+    "handle": "@rankboost_seo",
+    "phone": "+91 90000 01025",
+    "category": "digital_services",
+    "reports": [
+      { "type": "scam_report", "category": "impersonation", "amountLost": 4500, "description": "Posed as a partner marketing agency and vanished after retainer transfer.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "KnitHaven Crochet",
+    "platform": "instagram",
+    "handle": "@knithaven_crochet",
+    "phone": "+91 90000 01026",
+    "category": "other",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Handmade crochet bouquet arrived before birthday deadline.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "FlashPhone Outlet",
+    "platform": "whatsapp",
+    "handle": "@flashphone_outlet",
+    "phone": "+91 90000 01027",
+    "category": "electronics",
+    "reports": [
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 12000, "description": "Asked for Rs. 12,000 COD security deposit on WhatsApp and blocked me.", "status": "verified" },
+      { "type": "scam_report", "category": "fake_tracking", "amountLost": 9500, "description": "Sent edited courier receipt PDF that courier confirmed was invalid.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Petal & Balm",
+    "platform": "website",
+    "handle": "petalandbalm.in",
+    "phone": "+91 90000 01028",
+    "category": "beauty",
+    "reports": []
+  },
+  {
+    "businessName": "RetroGame Carts",
+    "platform": "other",
+    "handle": "retrogame_carts",
+    "phone": "+91 90000 01029",
+    "category": "electronics",
+    "reports": [
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 2200, "description": "Ordered retro handheld console from community listing; never shipped.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Veda Silver Craft",
+    "platform": "instagram",
+    "handle": "@vedasilver_craft",
+    "phone": "+91 90000 01030",
+    "category": "fashion",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "925 hallmarked silver earrings matched listing photos and weight.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "CourseVault PDF",
+    "platform": "telegram",
+    "handle": "@coursevault_pdf",
+    "phone": "+91 90000 01031",
+    "category": "digital_services",
+    "reports": [
+      { "type": "scam_report", "category": "fake_product", "amountLost": 999, "description": "Bundle link led to empty Google Drive folder; admin ignored messages.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "RoastCraft Beans",
+    "platform": "website",
+    "handle": "roastcraft-coffee.in",
+    "phone": "+91 90000 01032",
+    "category": "other",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Fresh medium-roast Chikmagalur beans delivered in 2 days.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "Mirage Fragrances",
+    "platform": "instagram",
+    "handle": "@mirage_fragrances.in",
+    "phone": "+91 90000 01033",
+    "category": "beauty",
+    "reports": [
+      { "type": "scam_report", "category": "fake_product", "amountLost": 3800, "description": "Tester bottle leaked alcohol-heavy liquid with scratched batch code.", "status": "verified" },
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 4200, "description": "Requested refund for damaged parcel and got blocked immediately.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "KeyCap Alley",
+    "platform": "other",
+    "handle": "keycap_alley",
+    "phone": "+91 90000 01034",
+    "category": "electronics",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "PBT keycap set arrived complete with wire puller.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "DenimRework Lab",
+    "platform": "instagram",
+    "handle": "@denimrework_lab",
+    "phone": "+91 90000 01035",
+    "category": "fashion",
+    "reports": [
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 2900, "description": "Custom patched jacket never delivered even after 5 weeks.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "CloudDesign Assets",
+    "platform": "website",
+    "handle": "clouddesign-assets.io",
+    "phone": "+91 90000 01036",
+    "category": "digital_services",
+    "reports": []
+  },
+  {
+    "businessName": "SilkRoute Pashmina",
+    "platform": "whatsapp",
+    "handle": "@silkroute_pashmina",
+    "phone": "+91 90000 01037",
+    "category": "fashion",
+    "reports": [
+      { "type": "scam_report", "category": "fake_product", "amountLost": 6200, "description": "Billed synthetic viscose shawl as pure handspun pashmina.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "ZenDesk Accessories",
+    "platform": "instagram",
+    "handle": "@zendesk_accessories",
+    "phone": "+91 90000 01038",
+    "category": "other",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Walnut desk mat and monitor riser look great and arrived on time.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "CryptoSignal VIP",
+    "platform": "telegram",
+    "handle": "@cryptosignal_vip_in",
+    "phone": "+91 90000 01039",
+    "category": "digital_services",
+    "reports": [
+      { "type": "scam_report", "category": "impersonation", "amountLost": 11000, "description": "Impersonated a public finance educator to sell fake managed-account slots.", "status": "verified" },
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 8500, "description": "Demanded withdrawal unlock fee then banned user from group.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "BohoBaskets Co",
+    "platform": "instagram",
+    "handle": "@bohobaskets_co",
+    "phone": "+91 90000 01040",
+    "category": "other",
+    "reports": [
+      { "type": "scam_report", "category": "non_delivery", "amountLost": 1750, "description": "Paid for rattan wall mirror; zero shipping updates after 3 weeks.", "status": "pending" }
+    ]
+  },
+  {
+    "businessName": "GlowLab Cosmetics",
+    "platform": "instagram",
+    "handle": "@glowlab_cosmetics",
+    "phone": "+91 90000 01041",
+    "category": "beauty",
+    "reports": [
+      { "type": "scam_report", "category": "fake_tracking", "amountLost": 2300, "description": "Gave tracking ID that stayed in label-created status for 20 days.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "LensRentals Hub",
+    "platform": "whatsapp",
+    "handle": "@lensrentals_hub",
+    "phone": "+91 90000 01042",
+    "category": "electronics",
+    "reports": [
+      { "type": "scam_report", "category": "blocked_after_payment", "amountLost": 5000, "description": "Took Rs. 5,000 security deposit before pickup and stopped answering calls.", "status": "pending" }
+    ]
+  },
+  {
+    "businessName": "ToteCraft Mumbai",
+    "platform": "instagram",
+    "handle": "@totecraft_mumbai",
+    "phone": "+91 90000 01043",
+    "category": "fashion",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Heavy canvas laptop tote stitched cleanly and shipped next day.", "status": "verified" }
+    ]
+  },
+  {
+    "businessName": "SmartHome Mini",
+    "platform": "website",
+    "handle": "smarthome-mini.in",
+    "phone": "+91 90000 01044",
+    "category": "electronics",
+    "reports": []
+  },
+  {
+    "businessName": "SketchBook Prints",
+    "platform": "other",
+    "handle": "sketchbook_prints",
+    "phone": "+91 90000 01045",
+    "category": "other",
+    "verificationStatus": "verified",
+    "reports": [
+      { "type": "positive_review", "category": "genuine_experience", "amountLost": 0, "description": "Archival art prints arrived flat-packed in rigid mailer.", "status": "verified" }
+    ]
+  }
+]

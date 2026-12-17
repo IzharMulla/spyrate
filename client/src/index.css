@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --color-mint: #C1DCDC;
+  --color-ink: #1E1E1E;
+}
+
+html {
+  scroll-behavior: smooth;
+}
