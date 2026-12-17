@@ -17,11 +17,12 @@ SpyRate helps buyers verify Instagram, WhatsApp, and Telegram sellers before sen
    cd ../client && npm install
    ```
 2. **Configure environment (`server/.env`):**
-   Copy `server/.env.example` to `server/.env` and ensure MongoDB is running locally (`mongodb://127.0.0.1:27017/spyrate`). Optional: add `CLOUDINARY_*` and `GEMINI_API_KEY`.
-3. **Seed demo data:**
+   Copy `server/.env.example` to `server/.env` and ensure MongoDB is running locally (`mongodb://127.0.0.1:27017/spyrate`). Optional: add `CLOUDINARY_*`, `GEMINI_API_KEY`, and `GEMINI_MODEL` (`gemini-3.8-flash` by default).
+3. **Seed demo data & bulk stores:**
    ```bash
    cd spyrate/server
    npm run seed
+   npm run import:sellers
    ```
    Demo accounts created:
    - **Moderator (Admin):** `admin@spyrate.dev` / `Admin@12345`
